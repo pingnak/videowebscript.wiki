@@ -1,18 +1,18 @@
-#summary How to build it.
+#How to build it.
 
-= Introduction =
+## Introduction
 
 Look at all of that source code.  If you're feeling adventurous, then you can build it and modify it, yourself.  It should be pretty easy to modify the html templates, though I plan to make that 'easier' in the near future.
 
-= Building It =
+## Building It
 
 The AIR source code can be built with Apache Ant, and some recent version of Adobe AIR SDK and ANT (both require a Java runtime environment).  Whatever AIR SDK is in your path, is what the ant script will use.
 
 You will still need Adobe Flash CS5.5, or later to change the hideous little UI's appearance.
 
-[https://ant.apache.org/]
+https://ant.apache.org/
 
-[http://www.adobe.com/devnet/air/air-sdk-download.html]
+http://www.adobe.com/devnet/air/air-sdk-download.html
 
 The build script will generate a self signed certificate for your AIR app, if you don't have one.  Once you've built your own, you'll probably encounter a problem, where the certificate doesn't match, so AIR won't install your app.  Just uninstall the previous version, yourself, and you'll be able to install the new one, that you built, with your own certificate.
 
