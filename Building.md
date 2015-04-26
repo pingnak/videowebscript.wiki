@@ -30,7 +30,7 @@ If you're feeling adventurous, just...
 
 ... to configure and build all of the targets.  
 
-4. Install Adobe AIR, to install and run .air files.
+Install Adobe AIR, to install and run .air files.  Otherwise it makes native installers with a copy of AIR embedded in them, so it's probably redundant.
 
     https://get.adobe.com/air/
 
