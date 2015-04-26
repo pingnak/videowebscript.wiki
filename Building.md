@@ -32,7 +32,7 @@ If you're feeling adventurous, just...
 
 Install Adobe AIR, to install and run .air files.  Otherwise it makes native installers with a copy of AIR embedded in them, so it's probably redundant.
 
-    https://get.adobe.com/air/
+https://get.adobe.com/air/
 
 The setup script will generate a self signed certificate for your AIR app, if you don't have one.  Once you've built your own, you'll probably encounter a problem, where the certificate doesn't match, so AIR won't install your app.  Just uninstall any previous versions, yourself, and you'll be able to install the new one, that you built, with your own certificate.
 
