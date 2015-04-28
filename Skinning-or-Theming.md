@@ -69,9 +69,9 @@ If your media files have metadata, well, good for you.  These tools only go by t
 
 I 'skinned' the video player controls, mainly so I could see my shuffle, next and prev controls, in context with the player controls.  If you don't have a folder full of cartoons or stand-alone 'episodes'.  If you play randomly, it does a proper shuffle of the folder, just like the jukebox player does.  You would reduce the size and complexity of the file greatly by removing this 'skinning'.
 
-I basically disabled the skinning on mobile devices because most of them behave *differently*.  On Apple devices, you can't full-screen (or adjust the volume) of the video yourself.  Maybe I could just show the browser's controls when it's full screen, and revert back to mine...
+I basically disabled the skinning on mobile devices because most of them behave *differently*.  On Apple devices, you can't full-screen (or adjust the volume) of the video yourself.
 
 On Android/Amazon Silk devices, if you don't full-screen *just the video player*, like in my case, where I have to full-screen the containing window with the video player and controls, the thing goes into a wacky mode where the video isn't centered, touching it pans it, etc.  I could probably replace my controls with theirs, only when it's full-screen, but then I don't get my title navigation controls.
 
-Maybe it's just something that I'm doing 'wrong'.  It's always hard to tell if you're doing something 'right' in web development.  What works perfectly in three or more 'common' browsers won't work at all in a hundred other browsers.
+Maybe it's just something that I'm doing 'wrong'.  It's always hard to tell if you're doing something 'right' in web development.  What works perfectly in three or more 'common' browsers won't work at all in a hundred other browsers.  Maybe I could just show the browser's controls when it's full screen, and revert back to mine... except Apple, who made 'full screen' video impossible, without their own controls.
 
