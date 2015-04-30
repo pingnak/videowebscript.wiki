@@ -11,3 +11,7 @@ If you want to make a 'play list', just copy (or symlink) a bunch of files to an
 The [templates folder](https://github.com/pingnak/videowebscript/tree/master/AIR/templates) also contains a simpler version of the player, without the navigation, shuffle, or continuous play behavior.  In case you needed to trigger them one at a time.  The javascript is pretty simple.  Make it as hard or as easy, or as personalized as you like.
 
 So far, the intermingled html files have not interfered with any dedicated media players, like USB thumbs for car radios.  You can pull that out of the car and play them on a computer without installing them into whatever greedy MP3 player is installed on there.
+
+If you have an HTTP server set up and point it to this, this will also allow any 'HTML5' browsers on anything else to play your music.
+
+Keep in mind, if you set this up on a server for the WWW, and you don't own the content, or otherwise have a license to distribute it, you could be in some legal trouble...
