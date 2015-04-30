@@ -15,3 +15,12 @@ So far, the intermingled html files have not interfered with any dedicated media
 If you have an HTTP server set up and point it to this, this will also allow any 'HTML5' browsers on anything else to play your music.  Even phones and tablets that are connected to your network.
 
 Keep in mind, if you set this up on a server for the internet, and you don't own the content, or otherwise have a license to distribute it, you could be in some legal trouble...
+
+## Other Free, Open Source Tools You'll Probably Like
+
+http://sourceforge.net/projects/audacity/
+
+http://lame.sourceforge.net/
+
+http://sox.sourceforge.net/
+
