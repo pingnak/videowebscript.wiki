@@ -45,7 +45,7 @@ The index_template.html files have a common format.  It's just basically an empt
     -->
 
     <!--INDEXES_HERE-->
-    This is where the file+folder list (in my template, the right list) get expanded inline.
+    This is where the file+folder list get expanded inline, to visit child folders and play media.
 
 ## The 'REPLACE_ME' Tags
 
