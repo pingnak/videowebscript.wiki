@@ -15,3 +15,10 @@ As another example, if you network smart TVs in a venue, you could either stream
 Keep in mind, if you set this up on a server for the internet, or for public viewing, and you don't own the content, or otherwise have a license to distribute or present it, you could be in some legal trouble...
 
 Otherwise, making your own personal 'youtube' just got real easy, except if it gets too popular, then scaling it up becomes an issue.
+
+## Other Free, Open Source Tools You'll Probably Like
+
+https://handbrake.fr/
+
+http://fixounet.free.fr/avidemux/
+
