@@ -17,8 +17,7 @@ The index_template.html files have a common format.  It's just basically an empt
     -->
 
     <!--FOLDERS_HERE-->
-
-This is where the index list (in my template, the left list) get expanded.
+    This is where the index list (in my template, the left list) get expanded.
 
     <!--INDEX_TOC_FOLDER
     (Whatever you put in here gets expanded + translated, for each folder in the project, above the files it contains) 
@@ -29,8 +28,7 @@ This is where the index list (in my template, the left list) get expanded.
     -->
 
     <!--INDEXES_HERE-->
-
-This is where the title list (in my template, the right list) get expanded inline.
+    This is where the title list (in my template, the right list) get expanded inline.
 
 ## player_template.html
 
@@ -47,7 +45,7 @@ This is where the title list (in my template, the right list) get expanded inlin
     -->
 
     <!--INDEXES_HERE-->
-This is where the file+folder list (in my template, the right list) get expanded inline.
+    This is where the file+folder list (in my template, the right list) get expanded inline.
 
 ## The 'REPLACE_ME' Tags
 
