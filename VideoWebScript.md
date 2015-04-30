@@ -12,6 +12,6 @@ If you have a NAS box with an HTTP server, you can point it directly at this out
 
 As another example, if you network smart TVs in a venue, you could either stream content to them, or without a network, plug USB thumb drives into them, open up the page, randomly loop the tracks, and make the video full-screen.  Now you have an ad server that just runs on the TV set, all by its self.
 
-Keep in mind, if you set this up on a server for the WWW, or for public viewing, and you don't own the content, or otherwise have a license to distribute or present it, you could be in some legal trouble...
+Keep in mind, if you set this up on a server for the internet, or for public viewing, and you don't own the content, or otherwise have a license to distribute or present it, you could be in some legal trouble...
 
 Otherwise, making your own personal 'youtube' just got real easy, except if it gets too popular, then scaling it up becomes an issue.
