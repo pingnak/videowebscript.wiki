@@ -4,11 +4,13 @@ Copies of the built-in templates can be found in this folder...
 
 https://github.com/pingnak/videowebscript/tree/master/AIR/templates
 
-The Jukebox and Video player scripts now support a simplified template (all in one file).
+The JukeboxScript, VideoWebScript and ContactSheet scripts now support a simplified template format.  One html file for the index, and one html file for the player.
+
+I include the default template, used in the app, and modified/simplified templates to demonstrate the basics of changing the generated web content's appearance/behavior.
 
 ## index_template.html
 
-The index_template.html files have a common format.  It's just basically an empty version of the web page, with a few curious comments.  
+The index_template.html files have a common format.  It's just basically an empty version of the web page, with a few *special* comments.  
 
     <!--INDEX_SMALL
     (Whatever you put in here gets expanded + translated, for each folder in the project) 
