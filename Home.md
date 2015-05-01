@@ -24,13 +24,13 @@ Generate Web Interfaces To View Photos]
 
 ## The Projects
 
-  * [AIRWebScript] - An Adobe AIR app For Mac, Windows, ~~Linux~~ (thanks, Adobe, for being short-sighted nitwits), etc. users.  With setup software for your OS, and a graphical user interface.
+  * [AIR VideoWebScript](https://github.com/pingnak/videowebscript/wiki/VideoWebScript) - An Adobe AIR app For Mac, Windows,
 
-  * [AIRContactSheet] - An organizer/indexer/thumbnailer for digital photographs.
+  * [AIR ContactSheet](https://github.com/pingnak/videowebscript/wiki/ContactSheet) - An organizer/indexer/thumbnailer for digital photographs.
 
-  * [AIRWebJukebox] - An organizer/indexer/player for MP3 music.
+  * [AIR WebJukebox](https://github.com/pingnak/videowebscript/wiki/JukeboxScript) - An organizer/indexer/player for MP3 music.
 
-  * [BASHWebScript] - A set of simple BASH (Mac, Linux, UNIX) shell scripts based on several command line tools, to do the video export.
+  * [BASHWebScript](https://github.com/pingnak/videowebscript/wiki/BASH) - A set of simple BASH (Mac, Linux, UNIX) shell scripts based on several command line tools, to do the video export.
 
 ## Compatibility
 
@@ -42,15 +42,30 @@ The generated content works with iOS, Android, various desktop browsers, basical
   * Works with a desktop Chrome browser and a ChromeCast device, but inefficiently.
   * Pointing a symbolic link at the accessible content with a web server works great, to stream to devices
 
-http://html5test.com/results/other.html 
-Also try HTML5test, for a list attempting to break down these capabilities by devices and browsers...
+Also try [HTML5test](http://html5test.com/results/other.html), for a list attempting to break down these capabilities by devices and browsers...
 
-##License
+## Use Cases
 
-I picked the MIT license, mainly because the 'contact sheet' app [https://github.com/bashi/exif-as3 uses an 'exif-as3' library from GitHub] that picks through the EXIF data in jpeg files, and that's its license.
+### Just Some Files
 
-I can't control what you do with it, and don't really care, because _I can't control what you do with it_.  Use it, abuse it, modify and release it again as your own without giving me any 'credit'.  Just don't blame me for what happens if you break laws or try to use it as part of a missile guidance system and blow yourself up, or whatever.
+You just put a bunch of files on a 'thumb drive', to give to someone.  A quick run of this will make a player to both index what is on it, and preview.  This preview does not require a user to install any software, or allow a local computer (like one running iTunes or similarly badly behaved players) to 'import' the files into its self.
 
-The output of these tools is your own.  What it generates is just plain HTML with minimal javascript code to do the job.  It's too trivial to care about.  Grab the source and make any changes you like.
+### Intranet/DLNA/'Media Sharing'
 
-JPGEncoder.as found its way back into the project, for AIR 2.6+Linux compatibility, and that's "Copyright (c) 2008, Adobe Systems Incorporated - All rights reserved."  If you build with a newer version of AIR/Flex that has BitmapData.encode in it, you can be rid of this.
+If you have a NAS or dedicated server already up and running that supports an HTTP server, and are playing from a 'PC' of some sort, or a 'Smart TV' with sufficient HTML5 support, or from phones/tablets/etc. connected to your wireless network, this will provide a very low-impact 'DLNA'-like service.  Since the browsers already opens and plays MP3/MP4, there's no need to convert them in realtime, like a DLNA server does.  This also 'indexes' (generates the web pages) very quickly, compared to most DLNA servers.  While it won't play on an XBO360/PS3, the web browser on newer consoles may eventually have enough support for HTML5 media to work.  Certain models of Smart TV sets also have sufficiently high HTML5 compatibility to work.  If you've ever seen a 'smart' TV or game console indexing files before it will play them, or even working with DLNA, this is *instantaneous* access, by comparison.
+
+### Ad/Kiosk
+
+If you carefully select a 'smart' TV that has HTML5 support for your media, you can plug a thumb drive into it, open the folder, play, and have it loop ads/presentations all day, without any external boxes/connections.
+
+### Rough Cut Preview
+
+If you have a lot of things shot as video, this will allow you to make a 'rough cut' of what you have, simply by putting the shots together and playing sequentially.  A rough cut that anyone can participate in editing, commenting on, etc.
+
+### Your Own Little Private Youtube/Podcast
+
+It's just HTML media and content.  If you set up a 'live' web server, pointing at your media, you can share content on the 'real' internet.  (I don't recommend this if you don't personally own every bit of content that you share.  There are nasty legal liabilities involved.)  Most home ISPs strictly forbid setting up a server, and usually your upload rate is severely limited, to begin with.  Most web hosting services have limits to how much storage you can have, at any given cost.  If your site becomes 'popular', you may need to seek more complex and expensive arrangements for hosting video.  But these are a known quantity which most major web hosts can guide you through.
+
+### Tutorial/Example
+
+Well, maybe this set of tools isn't *exactly* what you wanted.  It can either be modified to your heart's contentment, or, if Adobe AIR is 'creepy' to you for some reason, you can port it to whatever else.  It shows ways that it can be done.  One could certainly look for '.txt' files to add content, and insert that into the links, to add details/commentary.  Or use a canned 'forum' and use the titles names as keys for forum topics, and generate all of that automatically, as well.  As any open source software should do, this serves as an example of how it can be done, even if you don't want *this one*.  I don't mind.  You can keep it secret, if you like.  Nobody ever needs to know where you got the idea.  If you're like me, you'll forget where you got the idea, anyway.
