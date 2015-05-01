@@ -40,7 +40,7 @@ Try [Can I use...?](http://caniuse.com/), for a list of major browsers, and whet
 
 ### Just Some Files
 
-You just put a bunch of files on a 'thumb drive', to give to someone.  A quick run of this will make a player to both index what is on it, and preview.  This preview does not require a user to install any software, or allow a local computer (like one running iTunes or similarly badly behaved players) to 'import' the files into its self.
+You just put a bunch of files on a 'thumb drive', to give to someone.  A quick run of this will make a player to both index what is on it, and preview.  This preview does not require a user to install any software, or encourage a local computer (like one running iTunes or similarly badly behaved players) to 'import' the files into its self, automatically converting you into a skeevy media pirate.
 
 ### Intranet/DLNA/'Media Sharing'
 
