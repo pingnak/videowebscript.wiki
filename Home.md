@@ -12,25 +12,15 @@ All these scripts do are iterate through folders and build a web page interface 
 
 This provides a consistent, portable user interface for that content on practically any computer you open it with, given an HTML5 compatible-enough browser.
 
-## To Just Get The Binaries (What you're probably here for...)
-
-https://github.com/pingnak/videowebscript/blob/master/AIR/videowebscript/deploy/VideoWebScript.air
-VideoWebScript.air - Generate Web Interfaces To Play MP4/M4V]
-
-https://github.com/pingnak/videowebscript/blob/master/AIR/jukeboxscript/deploy/JukeboxScript.air JukeboxScript.air Generate Web Interfaces To Play MP3
-
-https://github.com/pingnak/videowebscript/blob/master/AIR/contactscript/deploy/ContactSheet.air ContactSheet.air
-Generate Web Interfaces To View Photos]
-
 ## The Projects
 
-  * [AIR VideoWebScript](https://github.com/pingnak/videowebscript/wiki/VideoWebScript) - An Adobe AIR app For Mac, Windows,
+  * [AIR Video Web Script](https://github.com/pingnak/videowebscript/wiki/VideoWebScript) - An Adobe AIR app For Mac, Windows,
 
-  * [AIR ContactSheet](https://github.com/pingnak/videowebscript/wiki/ContactSheet) - An organizer/indexer/thumbnailer for digital photographs.
+  * [AIR Contact Sheet](https://github.com/pingnak/videowebscript/wiki/ContactSheet) - An organizer/indexer/thumbnailer for digital photographs.
 
-  * [AIR WebJukebox](https://github.com/pingnak/videowebscript/wiki/JukeboxScript) - An organizer/indexer/player for MP3 music.
+  * [AIR Jukebox Script](https://github.com/pingnak/videowebscript/wiki/JukeboxScript) - An organizer/indexer/player for MP3 music.
 
-  * [BASHWebScript](https://github.com/pingnak/videowebscript/wiki/BASH) - A set of simple BASH (Mac, Linux, UNIX) shell scripts based on several command line tools, to do the video export.
+  * [BASH Web Script](https://github.com/pingnak/videowebscript/wiki/BASH) - A set of simple BASH (Mac, Linux, UNIX) shell scripts based on several command line tools, to do the video export.
 
 ## Compatibility
 
@@ -42,7 +32,9 @@ The generated content works with iOS, Android, various desktop browsers, basical
   * Works with a desktop Chrome browser and a ChromeCast device, but inefficiently.
   * Pointing a symbolic link at the accessible content with a web server works great, to stream to devices
 
-Also try [HTML5test](http://html5test.com/results/other.html), for a list attempting to break down these capabilities by devices and browsers...
+Also try [HTML5test](http://html5test.com/results/other.html), for a list attempting to break down these capabilities by devices and browsers.  
+
+Try [Can I use...?](http://caniuse.com/), for a list of major browsers, and whether specific features will work, with what versions.
 
 ## Use Cases
 
