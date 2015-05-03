@@ -2,7 +2,7 @@
 
 Copies of the built-in templates can be found in this folder...
 
-https://github.com/pingnak/videowebscript/tree/master/AIR/templates
+https://github.com/pingnak/videowebscript/tree/master/templates
 
 The JukeboxScript, VideoWebScript and ContactSheet scripts now support a simplified template format.  One html file for the index, and one html file for the player.
 
