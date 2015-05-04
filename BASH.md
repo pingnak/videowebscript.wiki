@@ -32,6 +32,12 @@ If you look closely, you'll see I grabbed the simplified version of the videoweb
 
 GNU find works a particular way, and I didn't feel like fighting with it.  So I generate both the index, and folder tree at the same time, and navigate with the index, rather than providing folder navigation in 'empty' folders, to reach folders with media in them.
 
-The temporary files (tmp.txt, toc1.txt, toc2.txt) are artifacts of not being able to make OS X 'named pipe' function (mkfifo) to work.  It looks pretty simple, but I just got errors instead of results.  I'm sure there's a cleaner way of doing it, but I didn't spend the time finding one.
+The temporary files (tmp.txt, toc1.txt, toc2.txt, css.txt) are artifacts of not being able to make OS X 'named pipe' function (mkfifo) to work, and not being able to send $labels inside of `backquotes`.  It looks pretty simple, but I just got errors instead of results.  I'm sure there's a cleaner+faster way of doing it, but I didn't spend the time finding one.
 
 The jukeboxscript.sh is nearly identical to videowebscript.sh, as are the AIR apps.  I should probably figure out some way to unify them, except the AIR apps' interface would become a bit icky... ickier... not good... whatever.  Same with passing more parameters to one kind of script.  
+
+I've noticed a few examples of file names with regular expression characters causing problems.  I have not fixed it.
+
+The AIR version of VideoWebScript applies a dumb 'heuristic' to try to find frames with 'interesting' content, rather than blank frames, blurred frames, nothing frames.  It tries a few frames at random before it settles on a 'best', or a 'good enough'.  It does this by the size of the file, and obviously won't detect the lead character's face, or whatever.  It takes a little more time, but far less time reviewing for, and correcting those simple errors manually.  
+
+If you don't like the thumbnail that it chose, just delete the thumbnail files with unacceptable frames, and the tool will pick something different, next time you run it.  It is noticeably better than the BASH script, which just picks a frame and uses with it, but obviously it can never be perfect.  Frames are picked from the 'middle' portion of the file, skipping regions that generally have titles/credits.  If you make a frame for yourself, name the jpeg file the same as the video, and put it where the video is, the tool won't overwrite it, and your image will appear in the player's index.
