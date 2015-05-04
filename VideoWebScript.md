@@ -16,6 +16,9 @@ Keep in mind, if you set this up on a server for the internet, or for public vie
 
 Otherwise, making your own personal 'youtube' just got real easy, except if it gets too popular, then scaling it up becomes an issue.
 
+If you don't like a thumbnail that it chooses, just delete any thumbnail files with unacceptable frames, and the tool will pick something different, next time you run it.  It is noticeably better than the BASH script, which just picks a frame and uses with it, but obviously it can never be perfect.  Frames are picked from the 'middle' portion of the file, skipping regions that generally have titles/credits.  If you make a frame for yourself, name the jpeg file the same as the video, and put it where the video is, the tool won't overwrite it, and your image will appear in the player's index.
+
+
 ## Other Free, Open Source Tools You'll Probably Like
 
 https://handbrake.fr/
