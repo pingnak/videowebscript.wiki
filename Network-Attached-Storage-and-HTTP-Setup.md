@@ -2,15 +2,17 @@
 
 So, you may be asking, "Why use this?  I have DLNA?"
 
-First off, this in no way disables DLNA.  You can still use DLNA *and* be able to access the content with most web browsers.  It just gives you another way to do it.  
+First off, this in no way disables DLNA.  You can still use DLNA *and* be able to access the content with most web browsers.  This just gives you another way to do it.
 
-Once you've seen how fast and stable it is on a web browser, you will hate DLNA, for many very good reasons.
+Once you've seen how fast and stable it is on a web browser, you will hate DLNA even more, for many very good reasons.
 
 The main requirement is, your movies should be MP4, and your music should be MP3 and your photos should be JPEG.  Those are the formats that are most 'universal' in the never-ending browser wars.
 
+See 'What if your media is not MP4?', below.
+
 DLNA does realtime translations of your media, to 'match' whatever device it's playing on.  This is great for embedded devices, like game consoles, but requires the installation and configuration of software on all other devices... the kinds that already have a modern web browser on them.
 
-Also, to support DLNA like this, you need the *more expensive* NAS box, with the faster CPU.  If you just serve the content as already-baked web content, you could do that computationally expensive conversion to MP4 with a script, on your own time, *and do it right*.  The NAS doesn't have to work very hard at all, and unlike DLNA, won't cut corners on quality, because it doesn't even have to do much of anything but dump the contents of files into a socket.  Even simpler than a file copy.
+Also, to support HD content on DLNA like this, you need the *more expensive* NAS box, with the faster CPU.  If you just serve the content as already-baked web content, you could do that computationally expensive conversion to MP4 with a script, on your own time, offline, *and do it right*.  The NAS doesn't have to work very hard at all, and unlike DLNA, won't cut corners on quality.
 
 If you already use DLNA, then somewhere on your drive, are all of your movies/songs/etc. that DLNA serves.  If it's already MP4 format, you can simply drop a symbolic link (most NAS systems are Linux) to your media library into one of the folders that your NAS's web server uses, to serve content by default.  DONE!
 
@@ -51,6 +53,8 @@ Your DiskStation will make a 'web' root share.  Give your own account (read/writ
 From here, you can either edit the index.html directly, or drop symbolic link(s) to your media folder with the 'index.html' in them, and navigate to them with the browser's address bar, then make internet shortcuts. 
 
 Wherever you see 'myNASnameorIP', from now on, that's the IP of your NAS, or whatever you named it, through whatever method.  I do highly recommend a fixed IP address be assigned to your NAS, either in its own configuration, or with your router, assuming a router with advanced enough configuration options to tell the DHCP server to 'reserve' IP addresses for devices.
+
+You can't make the symbolic link outside of the NAS box.  Even if you're running Linux, the 'link' you make will be relative to your client computer's paths and assumption, not the NAS Box's internal assumptions about path.
 
 If you want to make a symbolic link, FileStation will let you down.  You'll have to go into Control Panel -> Terminal & SMTP, and enable SSH.  From a shell with ssh available to it, you can type...
 
@@ -93,7 +97,22 @@ https://www.synology.com/en-global/knowledgebase/tutorials/480
 
 http://forum.synology.com/wiki/index.php/How_to_Host_a_Website_with_the_Synology_Server
 
-You can google around for more.
+You can google around for more examples/howtos.
 
 Once you're happy with what you have, you can disable the SSH shell, if you aren't going to use it very often.  The more things you leave 'on', the more potential security issues you create.
 
+# WD My Cloud / WD My Cloud EX2/EX4
+
+It appears to be possible to run apps with a Western Digital My Cloud EX2/EX4, and even configure other models, that support SSH.
+
+Windows users should install [PuTTY](http://www.openssh.com/windows.html), to get ssh.  Everyone else probably has it, by default.
+
+Google: WD My Cloud web server
+
+There are various people who claim to have done this successfully with their devices.  But it's a bit 'more complicated'.
+
+I don't have a 'My Cloud' device, so I can't verify or give step-by-step instructions.
+
+# Other NAS
+
+Overall, the process should be pretty similar for this, or OpenNAS, or other NAS capable of serving web content (like the 'web interface' through their configuration page).  If you can see your own html page on any other NAS, it can probably serve this web content without much trouble.
