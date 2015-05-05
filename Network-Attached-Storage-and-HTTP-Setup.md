@@ -1,6 +1,6 @@
 # Introduction
 
-So, you may be asking, "Why use this?  I have DLNA?"
+So, you may be asking, "Why use this?  I have DLNA/UPnP!"
 
 First off, this in no way disables DLNA.  You can still use DLNA *and* be able to access the content with most web browsers.  This just gives you another way to do it.
 
