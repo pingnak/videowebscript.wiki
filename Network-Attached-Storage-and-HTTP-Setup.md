@@ -109,10 +109,12 @@ Windows users should install [PuTTY](http://www.openssh.com/windows.html), to ge
 
 Google: WD My Cloud web server
 
-There are various people who claim to have done this successfully with their devices.  But it's a bit 'more complicated'.
+There are various people who claim to have done this successfully with their devices.  
+
+It's just a bit 'more complicated'.
 
 I don't have a 'My Cloud' device, so I can't verify or give step-by-step instructions.
 
 # Other NAS
 
-Overall, the process should be pretty similar for this, or OpenNAS, or other NAS capable of serving web content (like the 'web interface' through their configuration page).  If you can see your own html page on any other NAS, it can probably serve this web content without much trouble.
+Overall, the process should be pretty similar for or OpenNAS, or any other NAS capable of serving web content (like the 'web interface' through their configuration page).  If you can see your own html page on any other NAS, it can probably serve this web content without much trouble.
