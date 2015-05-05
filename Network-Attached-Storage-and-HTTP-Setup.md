@@ -22,7 +22,7 @@ On a web client type this into the address bar...
 
     http://myNASnameorIP/media
 
-A 'symbolic link' is basically a reference to a folder or file, that makes it look to the OS like it is *here*, but it's just pointing at the original, *over there*.
+A 'symbolic link' is basically a reference to a folder or file, that makes it look to the OS like it is *here*, but it's just pointing at the original, *over there*.  So you don't have to make a multi-terabyte copy of media content, to have it appear in your 'web' folder.
 
 Most DLNA servers truly punish you for adding anything to your media folders.  They'll kill the performance of the box *for days* while it re-indexes.  This is extra true for Synology boxes.  They go out of their way to open each and every file, scan metadata, etc., look for thumbnails, etc., in case you named 'Baby First Step.mp4' something like 'DOSDERP9.MP4', because your brain is stuck in the toy computer age of the 1980s.  Grow up and give your files and folders a descriptive name.
 
