@@ -8,7 +8,7 @@ Once you've seen how fast and stable it is on a web browser, you will hate DLNA 
 
 The main requirement is, your movies should be MP4, and your music should be MP3 and your photos should be JPEG.  Those are the formats that are most 'universal' in the never-ending browser wars.
 
-See 'What if your media is not MP4?', below.
+See '(What if your media is not MP4?)[https://github.com/pingnak/videowebscript/wiki/Network-Attached-Storage-and-HTTP-Setup#synology-diskstation-this-supports-any-of-them-any-hd-or-4k-or-whatever]', below.
 
 DLNA does realtime translations of your media, to 'match' whatever device it's playing on.  This is great for embedded devices, like game consoles, but requires the installation and configuration of software on all other devices... the kinds that already have a modern web browser on them.
 
