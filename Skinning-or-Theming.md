@@ -10,13 +10,20 @@ I include the default template, used in the app, and modified/simplified templat
 
 You can copy all three, or any one template to a folder, and point the tool at it, and it will use any templates that it finds there, and use its internal template for any that it does not.  The template.css file will be compiled into the others.
 
+# ALL_CAPS Things
+
+Most of the odd things you see in the HTML templates are token pasted in by the script.  There are only a few that are *required* by the script, to be there.  So you could make an index that only has one list, not one and a box with a more compact list of just folders, but the definitions for what should have gone there still need to be made, if only an empty comment 'stand in'.  Something like TITLE_TEXT will have the folder name pasted in, wherever it appears.  Each ALL_CAPS thing in the various 'special' comments also gets content pasted in.  Paths and titles, mostly, and potentially some style attributes set by the script, to do things like indent folders.
+
 ## template.css
 
 I broke the 'common' CSS out of the files into an external file that's baked in when the script is run.  So if you have some minor tweaks, like changing font, text size, color scheme, icons, etc., you can just point to a folder containing your own template.css, and the script tool will apply it.
 
 ## index_template.html
 
-The index_template.html files have a common format.  It's just basically an empty version of the web page, without the file/folder list, with a few *special* comments.  
+The index_template.html files have a common format.  It's just basically an empty version of the web page, without the file/folder list, with a few *special* comments.
+
+    /*INSERT_CSS_HERE*/
+    This is where the CSS file gets inserted into the file.
 
     <!--INDEX_SMALL
     (Whatever you put in here gets expanded + translated, for each folder in the project) 
@@ -40,6 +47,9 @@ The index_template.html files have a common format.  It's just basically an empt
 
 Like the index, with the special contents.  All of the details about opening/playing/skinning the player are contained within.  If the player behaves 'wrong' on a browser, look to the html first.
 
+    /*INSERT_CSS_HERE*/
+    This is where the CSS file gets inserted into the file.
+
     <!--INDEX_INDEX
     This is a folder item, stacked on the top of the list of files in this folder.
     -->
@@ -54,10 +64,6 @@ Like the index, with the special contents.  All of the details about opening/pla
 
     <!--INDEXES_HERE-->
     This is where the file+folder list get expanded inline, to visit child folders and play media.
-
-## The 'REPLACE_ME' Tags
-
-The various capitalized labels in the file and folder items get replaced by the tool.  If you compare input to output files, it's pretty obvious what is going on.
 
 ## The 'Bad Choices' I Made
 
@@ -96,4 +102,3 @@ I basically disabled the skinning on mobile devices because most of them behave 
 On Android/Amazon Silk devices, if you don't full-screen *just the video player*, like in my case, where I have to full-screen the containing window with the video player and controls, the thing goes into a wacky mode where the video isn't centered, touching it pans it, etc.  I could probably replace my controls with theirs, only when it's full-screen, but then I don't get my title navigation controls.
 
 Maybe it's just something that I'm doing 'wrong'.  It's always hard to tell if you're doing something 'right' in web development.  What works perfectly in five or more 'common' browsers won't work at all in another (usually Internet Explorer).  Maybe I could just show the browser's controls when it's full screen, and revert back to mine... except Apple, who made 'full screen' video impossible, without their own controls, but their full-screen player is a bit better than mine, I suppose.
-
