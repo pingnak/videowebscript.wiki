@@ -26,11 +26,11 @@ Just check 'Make Play Lists', and it will scan for any of these, when you run it
 
 To make a play list from scratch, you can go into any old folder and run this...
 
-   find . -name '*.mp3' > myplaylist.txt
+    find . -name '*.mp3' > myplaylist.txt
 
 ... or this, if you run Windows...
 
-   dir /s /b *.mp3 > myplaylist.txt
+    dir /s /b *.mp3 > myplaylist.txt
 
 ... then open it up with any text editor and remove the files you don't want in the list.  
 
