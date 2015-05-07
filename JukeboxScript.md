@@ -42,6 +42,18 @@ Because I cheated, and mine paths out of files, it doesn't actually care where t
 
 On the plus side, wide play list compatibility, so it's a near certainty that you can use existing play lists with this, or at least find a format to export them to.
 
+## Portable Play Lists
+
+If you want to carry a play list off somewhere, you will probably want to copy the files to a piece of media.  I don't do that.  Once you have the files on something, you can run the tool on it, and generate your web based player(s) on it.  What the tool generates are reference-based play lists.  
+
+Play lists tend to cross folder/file/organizational boundaries.  If you have a play list with 500 files in it, it's pretty likely some of the files won't be in a subset of the library that you are making 'portable'.  It will quietly ignore the missing files.  In other words, if you have a tree of...
+
+    Music/Happy
+    Music/Sad
+    Music/Dunno
+
+... and you run the tool on 'Sad', not 'Music', anything in Happy or Dunno will be excluded from any play lists that it finds in 'Sad'.
+
 ## Other Free, Open Source Tools You'll Probably Like
 
 http://sourceforge.net/projects/audacity/
