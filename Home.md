@@ -42,7 +42,7 @@ The generated content works with iOS, Android, Amazon Silk, various desktop brow
   * Works with a desktop Chrome browser and a ChromeCast device, but inefficiently.
   * Pointing a symbolic link at the accessible content with a web server works great, to stream to devices
 
-Also try [HTML5test](http://html5test.com/results/other.html), for a list attempting to break down these capabilities by devices and browsers.  
+Also try [HTML5test](http://html5test.com/results/other.html), for a list attempting to break down these capabilities by devices and browsers.  Especially before you invest in a 'Set Top Box' or 'Smart TV'.
 
 Try [Can I use...?](http://caniuse.com/), for a list of major browsers, and whether specific features will work, with what versions.
 
