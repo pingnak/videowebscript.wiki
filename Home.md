@@ -58,7 +58,7 @@ If you have a NAS or dedicated server already up and running that supports an HT
 
 ### Ad/Kiosk
 
-If you carefully select a 'smart' TV that has HTML5 support for your media, you can plug a thumb drive into it, open the folder, play, and have it loop ads/presentations all day, without any external boxes/connections.
+If you carefully select a 'smart' TV that has HTML5 support for your media, you can plug a thumb drive into it, open the folder, play, and have it loop ads/presentations/menus/specials all day, without any external boxes/connections.  Or with.
 
 ### Rough Cut Preview
 
