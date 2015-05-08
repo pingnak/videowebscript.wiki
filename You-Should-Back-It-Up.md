@@ -1,6 +1,6 @@
 #Back Up Your Media
 
-A little editorializing, here.
+A little editorializing / evangelizing, here.
 
 Eventually, a media collection ends up representing a lot of work.  Be it from ripping your own preciously purchased DVDs, that you keep as 'receipts' for having that media, to play only on your own network, and never share... or from downloading 1001 torrents (you *pirate scum*), or just all of your music accumulated since the 1980s.  Or perhaps it's home videos and digital/scanned family photos, and such, that, as it turns out, only you have a copy of, because you're the 'geek'.
 
