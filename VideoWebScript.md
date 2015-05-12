@@ -18,10 +18,24 @@ Otherwise, making your own personal 'youtube' just got real easy, except if it g
 
 If you don't like a thumbnail that it chooses, just delete any thumbnail files with unacceptable frames, and the tool will pick something different, next time you run it.  It is noticeably better than the BASH script, which just picks a frame and uses with it, but obviously it can never be perfect.  Frames are picked from the 'middle' portion of the file, skipping regions that generally have titles/credits.  If you make a frame for yourself, name the jpeg file the same as the video, and put it where the video is, the tool won't overwrite it, and your image will appear in the player's index.
 
+# What if your media is not MP4?
 
-## Other Free, Open Source Tools You'll Probably Like
+If you're used to doing things, one at a time, pecking in a graphical user interface (and most people only know how to do things this way), you probably believe this is *far too much work*.
+
+It is a lot of work, but fortunately you can make the computer do virtually all of it.
+
+Both VLC and Handbrake.fr have a 'batch mode' for doing mass conversions, offline.  They support basically anything that a DLNA server would serve, because they are built on top of the same libraries.
+
+Google for 'Handbrake mass conversion' or 'VLC mass conversion'.  Pick your favorite 'howto'.  Or write a script, since there are shell user interfaces for both, too.
 
 https://handbrake.fr/
 
+http://www.videolan.org/vlc/index.html
+
+It will take a long time, but this is the computer's time, not your own.
+
+## Other Free, Open Source Tools You'll Probably Like
+
 http://fixounet.free.fr/avidemux/
 
+http://calibre-ebook.com/
