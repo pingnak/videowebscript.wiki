@@ -26,22 +26,6 @@ A 'symbolic link' is basically a reference to a folder or file, that makes it lo
 
 Most DLNA servers truly punish you for adding anything to your media folders.  They'll kill the performance of the box *for days* while it re-indexes.  This is extra true for Synology boxes.  They go out of their way to open each and every file, scan metadata, etc., look for thumbnails, etc., in case you named 'Baby First Step.mp4' something like 'DOSDERP9.MP4', because your brain is stuck in the toy computer age of the 1980s.  Grow up and give your files and folders a descriptive name.
 
-# What if your media is not MP4?
-
-If you're used to doing things, one at a time, pecking in a graphical user interface (and most people only know how to do things this way), you probably believe this is *far too much work*.
-
-It is a lot of work, but fortunately you can make the computer do virtually all of it.
-
-Both VLC and Handbrake.fr have a 'batch mode' for doing mass conversions, offline.  They support basically anything that a DLNA server would serve, because they are built on top of the same libraries.
-
-Google for 'Handbrake mass conversion' or 'VLC mass conversion'.  Pick your favorite 'howto'.  Or write a script, since there are shell user interfaces for both, too.
-
-http://www.videolan.org/vlc/index.html
-
-https://handbrake.fr/
-
-It will take a long time, but this is the computer's time, not your own.
-
 # Synology DiskStation: This supports any of them; any 'HD' or '4K' or whatever.
 
 No matter how weak or old your DiskStation is.  This will work, assuming your network (WiFi/LAN) is up to the task.
@@ -103,19 +87,35 @@ You can google around for more examples/howtos.
 
 Once you're happy with what you have, you can disable the SSH shell, if you aren't going to use it very often.  The more things you leave 'on', the more potential security issues you create.
 
-# WD My Cloud / WD My Cloud EX2/EX4
-
-It appears to be possible to run apps with a Western Digital My Cloud EX2/EX4, and even configure other models, that support SSH.
+# WD My Cloud (Tested on EX4)
 
 Windows users should install [PuTTY](http://www.openssh.com/windows.html), to get ssh.  Everyone else probably has it, by default.
 
-Google: WD My Cloud web server
+The 'wade through Apache scripts' steps for 'WD My Cloud EX4' won't work.  Your changes in /etc/Apache2 will be reverted when you reboot, so it won't ever run your page that way.
 
-There are various people who claim to have done this successfully with their devices.  
+http://community.wd.com/t5/My-Book-Live/How-to-use-MBL-as-a-web-server/td-p/601067
 
-It's just a bit 'more complicated'.
+You'll have to do it the *sneaky* way.
 
-I don't have a 'My Cloud' device, so I can't verify or give step-by-step instructions.
+Log into the NAS as 'admin' (which is root).  Make a new share, called 'web', or whatever.  Slap some security on it, so only you edit it, since you don't want practical jokes from house guests on your network.  (Also, if you haven't already, please set a password on your NAS; letting just anyone log in as 'admin' is a really bad idea.)
+
+Enable SSH in the Network tab of Settings, then log in like it tells you to do.  (The 'yourIPaddress' is 192.168.0.xxx, or 10.0.0.xxx, or whatever shows up on the little display for on the front of the box.)
+
+    ssh sshd@yourIPaddress
+
+Create a symbolic link to your web share (in this case, named 'web', or whatever you decided to name that share).  If your media is already on the NAS, already generated, just change the first path (/shares/web) to a path to that content.  However deep the path to the content is, you can flatten it to just 'web', here.  The second path needs to be in '/var/www'.  
+
+    ln -s /shares/web /var/www/web
+
+Exit your ssh session.  That was it.  You should probably go back into the web UI and disable the SSH server.  Don't leave stray servers running.
+
+If you're just testing, then copy or make an index.html to your 'web' share, with comfy tools on your own computer, save it.  
+
+Type this into your address bar...
+
+    http://yourex4IPaddress/web
+
+You should see your web page.
 
 # Other NAS
 
