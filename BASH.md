@@ -18,6 +18,14 @@ For OS X + [Homebrew](http://brew.sh/):
 
 ## Details
 
+## videowebscript.sh vs videowebscript.py
+
+I rewrote it in Python.  Why?  Because I could.  Well, actually I rewrote it in Python, even though I didn't know Python.  Mostly this was a function of all of the crazy things I did and dependencies I added, to make the script work... sort of.  If a python script just requires 'python', then there's only one big, fat dependency to install, to make the script work, rather than... lots.  The Python script should work under Windows, with a Python interpreter installed, in your path, etc.  If you wanted to run the script on your NAS box, then getting python to work is your main concern.
+
+    python videowebscript.py /path/to/videos
+
+    python jukeboxscript.py /path/to/audio
+
 ### 'For Dummies'
 
 BASH is a shell script interpreter supported by Mac OSX and the various other UNIXes and LINUXes - usually by default.  If you are a Windows user, you're not necessarily out in the cold. there is always Cygwin or Win-BASH or various other GNU tools ports for windows.  It's possible the little script I have could be adapted to 'dir /s /b' and some of the token pasting iterators that 'CMD' supports, but... I don't feel motivated to.  If you're computer literate enough to use a shell script (or 'batch file'), you can read the script and port it yourself, or just install one of the aforementioned BASHes for Windows, to run this script, or run the AIR version.  Doing things with POSIX-compliant tools is a hateful mess under Windows.
