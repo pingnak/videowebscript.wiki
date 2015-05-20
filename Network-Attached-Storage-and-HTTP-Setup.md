@@ -87,7 +87,7 @@ You can google around for more examples/howtos.
 
 Once you're happy with what you have, you can disable the SSH shell, if you aren't going to use it very often.  The more things you leave 'on', the more potential security issues you create.
 
-# WD My Cloud (Tested on EX4)
+# WD My Cloud (Tested on EX4 and My Cloud 4TB single drive model)
 
 Windows users should install [PuTTY](http://www.openssh.com/windows.html), to get ssh.  Everyone else probably has it, by default.
 
@@ -103,9 +103,15 @@ Enable SSH in the Network tab of Settings, then log in like it tells you to do. 
 
     ssh sshd@yourIPaddress
 
+If you named the gadget and have things set up sort-of right on your network, you could type the name you gave it, instead of the IP address.
+
 Create a symbolic link to your web share (in this case, named 'web', or whatever you decided to name that share).  If your media is already on the NAS, already generated, just change the first path (/shares/web) to a path to that content.  However deep the path to the content is, you can flatten it to just 'web', here.  The second path needs to be in '/var/www'.  
 
     ln -s /shares/web /var/www/web
+
+For a 'regular' My Cloud, that's...
+
+    ln -s /shares/web /var/www/htdocs/web
 
 Exit your ssh session.  That was it.  You should probably go back into the web UI and disable the SSH server.  Don't leave stray servers running.
 
@@ -115,7 +121,7 @@ Type this into your address bar...
 
     http://yourex4IPaddress/web
 
-You should see your web page.
+You should see your index.html web page.  
 
 # Other NAS
 
