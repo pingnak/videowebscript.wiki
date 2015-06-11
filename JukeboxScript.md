@@ -18,30 +18,6 @@ Keep in mind, if you set this up on a server for the internet, and you don't own
 
 ## Play Lists
 
-If you copy some exported play list files into the directory structure that you ran this on, it will generate player pages for them.
-
-Just check 'Make Play Lists', and it will scan for any of these, when you run it...
-
-    m3u|m3u8|m4u|bio|txt|xspf|xml|wpl|smil|plist|kpl
-
-To make a play list from scratch, you can go into any old folder and run this...
-
-    find . -name '*.mp3' > myplaylist.txt
-
-... or this, if you run Windows...
-
-    dir /s /b *.mp3 > myplaylist.txt
-
-... then open it up with any text editor and remove the files you don't want in the list.  
-
-I do something a bit 'evil' with the imported play list data.  I scan for things that look like paths to sound files, and build a list of them.  So, wherever an odd XML file format buries the bodies, this should recursively find them and dig them up.  If it's a 'text' format, like m3u, one of those lines will usually have 'file name.mp3' (or the like) on the end.  Then I just compare it to the known list of files, and if it matches, I add it to the player page that is being generated, and add that page to the index.
-
-Most XML or m3u-like (lines of text) formats should work.  The '.txt' format from iTunes managed to be an exception, for being a tab-delimited spreadsheet format, with colons for file delimiters.  But you can export m3u or XML and it will work fine from iTunes, and most players support m3u, at least to export.
-
-Because I cheated, and mine paths out of files, it doesn't actually care where the files are located in the tree of MP3 files.  It just locates one named the same thing as in the play list, for its self.  This may be a problem if you have several versions of something with the same name, in different folders, for instance.  Otherwise, I'd have to seriously deal with DOS paths and URIs, and actually pay attention to the format of what I'm reading.  Yuck.
-
-On the plus side, wide play list compatibility, so it's a near certainty that you can use existing play lists with this, or at least find a format to export them to.
-
 ## Portable Play Lists
 
 If you want to carry a play list off somewhere, you will probably want to copy the files to a piece of media.  I don't do that.  Once you have the files on something, you can run the tool on it, and generate your web based player(s) on it.  What the tool generates are reference-based play lists.  
