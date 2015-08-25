@@ -78,6 +78,6 @@ https://handbrake.fr/downloads.php
 
 http://www.jedit.org/
 
-Note that some 'web protection' plugins call out sourceforge.net projects as 'potentially bad', because of SourceForge's suicidal decision to put shitware into 'installers', but these projects haven't migrated elsewhere, yet.  If you want infinitely worse, try any other 'download' site for Windows.
+Note that some 'web protection' plugins call out sourceforge.net projects as 'potentially bad', because of SourceForge's suicidal decision to put shitware into 'installers', but these projects haven't migrated elsewhere, yet.  If you want infinitely worse, try any other 'download' site for Windows, besides an open source project's home page.
 
 For people who don't like dealing with such B.S., just use your Linux 'app store' or a tool like [http://brew.sh/](Homebrew) for OS X, to get them.
